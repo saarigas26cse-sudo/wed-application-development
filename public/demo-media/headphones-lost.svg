@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="100%" stop-color="#FEF3C7"/>
+    </linearGradient>
+    <linearGradient id="hp" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg)"/>
+  <circle cx="320" cy="210" r="145" fill="#FDE68A" opacity="0.45"/>
+  <path d="M210 230 C210 115, 430 115, 430 230" fill="none" stroke="url(#hp)" stroke-width="26" stroke-linecap="round"/>
+  <path d="M232 226 C232 136, 408 136, 408 226" fill="none" stroke="#475569" stroke-width="8" stroke-linecap="round"/>
+  <rect x="182" y="210" width="56" height="106" rx="26" fill="url(#hp)"/>
+  <rect x="192" y="220" width="36" height="86" rx="18" fill="#1E293B"/>
+  <rect x="402" y="210" width="56" height="106" rx="26" fill="url(#hp)"/>
+  <rect x="412" y="220" width="36" height="86" rx="18" fill="#1E293B"/>
+  <rect x="200" y="236" width="12" height="5" rx="2.5" fill="#94A3B8" transform="rotate(-18 206 238)"/>
+  <text x="320" y="376" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#92400E">Wireless Over-Ear Headphones • Black</text>
+</svg>

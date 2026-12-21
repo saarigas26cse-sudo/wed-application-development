@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" width="640" height="420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFBEB"/>
+      <stop offset="100%" stop-color="#FDE68A"/>
+    </linearGradient>
+    <linearGradient id="leather" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#92400E"/>
+      <stop offset="100%" stop-color="#5C2D0C"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg)"/>
+  <rect x="170" y="135" width="300" height="175" rx="22" fill="url(#leather)"/>
+  <rect x="184" y="149" width="272" height="147" rx="16" fill="none" stroke="#D97706" stroke-width="2" stroke-dasharray="7 5" opacity="0.7"/>
+  <rect x="350" y="196" width="126" height="52" rx="14" fill="#78350F" stroke="#B45309" stroke-width="2"/>
+  <circle cx="384" cy="222" r="10" fill="#EAB308"/>
+  <rect x="206" y="108" width="140" height="35" rx="8" fill="#1D4ED8"/>
+  <rect x="220" y="118" width="68" height="7" rx="3" fill="#93C5FD"/>
+  <text x="320" y="376" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" font-weight="600" fill="#78350F">Brown Leather Bifold Wallet</text>
+</svg>
